@@ -1,0 +1,17 @@
+{
+  "name": "api-feature-flags-gradual-rollout",
+  "displayName": "Feature Flag Architecture, Percentage Rollouts, and Kill Switches (Kiến trúc Feature Flag, Triển khai Theo Tỷ lệ và Kill Switches)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-feature-flags-gradual-rollout",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Feature Flag Architecture, Percentage Rollouts, and Kill Switches | Kiến trúc Feature Flag, Triển khai Theo Tỷ lệ và Kill Switches - Thiết kế hệ thống đánh giá feature flag độ trễ thấp",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-feature-flags-gradual-rollout (Kiến trúc Feature Flag, Triển khai Theo Tỷ lệ và Kill Switches) to my current task",
+    "Validate inputs and checklist for api-feature-flags-gradual-rollout"
+  ]
+}
